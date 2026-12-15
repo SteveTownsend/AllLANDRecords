@@ -1,0 +1,9 @@
+{
+  "Nickname": "AllLANDRecords",
+  "Visibility": "Hidden",
+  "OneLineDescription": "LAND record collation for ESL-unaware xLODGen64",
+  "LongDescription": "For largeload orders where non-ESL-aware XxLODGen64 gets mod index overrun",
+  "PreferredAutoVersioning": "Default",
+  "RequiredMods": [],
+  "TargetedReleases": []
+}

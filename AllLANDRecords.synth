@@ -1,0 +1,6 @@
+{
+  "AddGitPatcher": {
+    "Url": "https://github.com/SteveTownsend/AllLANDRecords",
+    "SelectedProject": "AllLANDRecords\\AllLANDRecords.csproj"
+  }
+}
